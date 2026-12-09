@@ -156,6 +156,12 @@
     "prixMax": 6.5
   },
   {
+    "nom": "Pokémon ME06 : booster",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-me06-booster-0196214144613",
+    "prixMax": 6.5
+  },
+  {
     "nom": "Jeu de cartes à collectionner Bundle Écarlate et Violet - Évolutions Prismatiques 6 Boosters",
     "type": "Bundle 6 boosters",
     "url": "https://www.auchan.fr/pokemon-jeu-de-cartes-a-collectionner-bundle-ecarlate-et-violet-evolutions-prismatiques-6-boosters/pr-f1c6dcfd-5982-4b5d-a962-eab65314c47d",
@@ -195,6 +201,12 @@
     "nom": "Pokémon : Bundle - 6 Boosters",
     "type": "Bundle 6 boosters",
     "url": "https://www.e.leclerc/fp/pokemon-bundle-6-boosters-0820650556425",
+    "prixMax": 37
+  },
+  {
+    "nom": "Pokémon ME06 : booster bundle (6 boosters)",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.e.leclerc/fp/pokemon-me06-booster-bundle-6-boosters-0196214144002",
     "prixMax": 37
   },
   {
@@ -690,6 +702,12 @@
     "prixMax": 13
   },
   {
+    "nom": "Pokémon 30A : Mini Tin (modèle aléatoire)",
+    "type": "Mini tin",
+    "url": "https://www.e.leclerc/fp/pokemon-30a-mini-tin-modele-aleatoire-0196214146297",
+    "prixMax": 13
+  },
+  {
     "nom": "Pokémon : Portfolio (A4-9 pochettes) + 5 boosters",
     "type": "Portfolio + boosters",
     "url": "https://www.e.leclerc/fp/pokemon-portfolio-a4-9-pochettes-5-boosters-0196214105096",
@@ -729,6 +747,12 @@
     "nom": "Pokémon : Pokébox",
     "type": "Tin / Pokébox",
     "url": "https://www.e.leclerc/fp/pokemon-pokebox-0196214130807",
+    "prixMax": 26
+  },
+  {
+    "nom": "Pokémon : Pokébox (2 VISUELS - modèle aléatoire))",
+    "type": "Tin / Pokébox",
+    "url": "https://www.e.leclerc/fp/pokemon-pokebox-2-visuels-modele-aleatoire-0196214146907",
     "prixMax": 26
   },
   {
@@ -789,6 +813,12 @@
     "nom": "Pokémon ME05 : Pack 3 boosters",
     "type": "Tripack",
     "url": "https://www.e.leclerc/fp/pokemon-me05-pack-3-boosters-0196214142411",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon ME06 : pack 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-me06-pack-3-boosters-0196214144071",
     "prixMax": 21
   }
 ]
