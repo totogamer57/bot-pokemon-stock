@@ -2,40 +2,12 @@
 // Lancé toutes les 5 min par GitHub (.github/workflows/stock.yml).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { verifier } from './stock.js';
+import { alerter, euros, site } from './alerte.js';
 
-const { DISCORD_WEBHOOK, ROLE_ID } = process.env;
+const { DISCORD_WEBHOOK } = process.env;
 const produits = JSON.parse(readFileSync('produits.json', 'utf8'));
 const etat = existsSync('etat.json') ? JSON.parse(readFileSync('etat.json', 'utf8')) : {};
-const euros = (p) => (p == null ? '?' : `${p.toFixed(2).replace('.', ',')} €`);
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
-const site = (url) => new URL(url).hostname.replace(/^www\./, '');
-
-// les alertes partent une par une (Discord limite à ~5 messages / 2 s)
-let file = Promise.resolve();
-const alerter = (p, info) => (file = file.then(async () => {
-  const r = await fetch(DISCORD_WEBHOOK, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      username: 'Stock Pokémon',
-      content: ROLE_ID ? `<@&${ROLE_ID}>` : undefined,
-      embeds: [{
-        title: `🟢 EN STOCK : ${p.nom ?? info.nom}`.slice(0, 250), url: p.url, color: 0xffcb05,
-        fields: [
-          { name: 'Magasin', value: site(p.url), inline: true },
-          { name: 'Prix', value: euros(info.prix), inline: true },
-          { name: 'Type', value: p.type ?? '—', inline: true },
-          { name: 'État', value: info.etat === 'PreOrder' ? 'Précommande' : 'Disponible', inline: true },
-          { name: 'Lien', value: `[👉 Acheter ici](${p.url})` },
-        ],
-        image: info.image ? { url: info.image } : undefined,
-        timestamp: new Date().toISOString(),
-      }],
-    }),
-  });
-  await pause(800);
-  if (!r.ok) throw new Error(`webhook Discord refusé (${r.status})`);
-}));
 
 async function controler(p) {
   try {
