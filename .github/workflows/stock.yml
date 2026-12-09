@@ -9,12 +9,14 @@ concurrency: verif
 jobs:
   verif:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Chercher les nouveaux produits
+        run: node construire-liste.js || true
       - run: node verif.js
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
@@ -23,5 +25,5 @@ jobs:
         run: |
           git config user.name "bot-stock"
           git config user.email "bot-stock@users.noreply.github.com"
-          git add etat.json
-          git diff --cached --quiet || (git commit -m "etat du stock" && git push)
+          git add etat.json produits.json vus.json
+          git diff --cached --quiet || (git commit -m "maj stock" && git pull --rebase -q && git push)

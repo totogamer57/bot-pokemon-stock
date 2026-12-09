@@ -4,13 +4,14 @@ GitHub vérifie tes produits **toutes les 5 minutes, même PC éteint, gratuitem
 
 Dépôt en ligne : https://github.com/totogamer57/bot-pokemon-stock
 
-## Ajouter / retirer un produit
-1. Sur GitHub, ouvre `produits.json` → clique le crayon ✏️ (Edit).
-2. Ajoute une ligne comme celle-ci (attention aux virgules entre les lignes) :
-   ```json
-   { "nom": "ETB Évolutions Prismatiques (Leclerc)", "url": "https://www.e.leclerc/fp/...", "prixMax": 59.99 },
-   ```
-3. **Commit changes**. C'est pris en compte au prochain passage.
+## Quels produits ?
+Toutes les cartes Pokémon en français : ETB, displays, demi-displays, UPC, Super Premium, coffrets premium, bundles, mini tins, Pokébox, tripacks, duopacks, coffrets pin's, portfolios + boosters, boosters.
+**Toutes les 5 min**, le bot cherche aussi les nouveaux produits chez Auchan et Leclerc et les ajoute tout seul à `produits.json` avec un prix max = prix public du type (ETB 60 €, display 220 €, UPC 140 €, bundle 37 €, mini tin 13 €, tripack 21 €, duopack 15 €, booster 6,50 €…).
+Alerte = produit qui **revient en stock** au prix max ou moins (une seule alerte par retour), avec photo, prix, type et lien.
+
+## Changer un prix max / retirer un produit
+Sur GitHub, ouvre `produits.json` → crayon ✏️ → modifie `prixMax` ou supprime le bloc du produit → **Commit changes**.
+Un produit retiré à la main peut revenir tout seul : pour le bannir, ajoute son lien dans `vus.json`.
 
 ## Brancher Discord (une seule fois)
 1. Discord → ton serveur → clic droit sur le salon des alertes → **Modifier le salon → Intégrations → Webhooks → Nouveau webhook** → **Copier l'URL du webhook**.
@@ -28,7 +29,9 @@ Bouton **Run workflow** = vérifier tout de suite.
 ## Magasins
 | Marche | Bloque les robots |
 |---|---|
-| E.Leclerc, Auchan, La Grande Récré, JouéClub | King Jouet, Fnac, Cultura, Carrefour (erreur 403) |
+| E.Leclerc, Auchan, JouéClub (quelques coffrets) | King Jouet, Fnac, Cultura, Carrefour (anti-robot) — utilise leur bouton « Me prévenir » |
+
+La Grande Récré ne vend pas de cartes Pokémon en ligne.
 
 Sur Auchan/Leclerc, des vendeurs tiers vendent plus cher : mets toujours un `prixMax`.
 

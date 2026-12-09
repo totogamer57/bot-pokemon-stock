@@ -2,17 +2,22 @@
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const DISPO = ['InStock', 'LimitedAvailability', 'PreOrder', 'OnlineOnly'];
 
+const decoder = (s) => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(d)).replaceAll('&amp;', '&').replaceAll('&apos;', "'").replaceAll('&quot;', '"');
+
 // shortcut: on prend la 1re mention schema.org de la page (= le produit principal sur les sites testés) ;
 // si un site met d'abord des produits "similaires", il faudra un sélecteur propre à ce site.
 export function lireStock(html) {
   const etat = html.match(/schema\.org\\?\/(InStock|OutOfStock|PreOrder|BackOrder|SoldOut|Discontinued|LimitedAvailability|OnlineOnly|InStoreOnly)/)?.[1] ?? null;
   const p = html.match(/"price"\s*:\s*"?(\d+(?:[.,]\d+)?)/) ?? html.match(/itemprop="price"[^>]*content="(\d+(?:[.,]\d+)?)"/);
   const nom = html.match(/<meta[^>]+property="og:title"[^>]+content="([^"]+)"/)?.[1] ?? html.match(/<title[^>]*>([^<]+)/)?.[1];
+  const img = html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/)?.[1] ?? html.match(/"image"\s*:\s*\[?\s*"(https?:[^"]+)"/)?.[1];
   return {
     etat,
+    image: img ? img.replaceAll('\\/', '/').replaceAll('&amp;', '&') : null,
     enStock: DISPO.includes(etat),
     prix: p ? Number(p[1].replace(',', '.')) : null,
-    nom: nom?.trim().slice(0, 120) ?? null,
+    nom: nom ? decoder(nom).trim().slice(0, 120) : null,
   };
 }
 

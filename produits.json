@@ -1,4 +1,794 @@
 [
-  { "nom": "Pack 6 boosters Collection 151 (Auchan)", "url": "https://www.auchan.fr/pokemon-pack-de-6-boosters-collection-151/pr-C1770907", "prixMax": 36 },
-  { "nom": "Dresseur Guess Ultimate (Grande Récré)", "url": "https://www.lagranderecre.fr/jeux-educatifs/pokemon-dresseur-guess-ultimate.html", "prixMax": 40 }
+  {
+    "nom": "Booster cartes Pokémon  Écarlate et Violet Flammes Obsidiennes Évolution 3",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-booster-cartes-pokemon-ecarlate-et-violet-flammes-obsidiennes-evolution-3/pr-C1752482",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Cartes Pokémon Ecarlate et Violet",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-booster-cartes-pokemon-ecarlate-et-violet/pr-C1681784",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster de cartes Pokémon Scarlet ex 5 cartes",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-booster-de-cartes-pokemon-scarlet-ex-5-cartes/pr-11f51cfa-8e4d-435e-92bf-95b25ef5ba49",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon Aventures Ensemble EV09 - Ecarlate et Violet - Asmodee - cartes a collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-booster-pokemon-aventures-ensemble-ev09-ecarlate-et-violet-asmodee-cartes-a-collectionner-francaise/pr-0282d532-6948-4954-bf1c-5af5940e3f6e",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon EV02 - Ecarlate et Violet : Evolutions à Paldea - Asmodee - cartes a collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/asmodee-booster-pokemon-ev02-ecarlate-et-violet-evolutions-a-paldea-asmodee-cartes-a-collectionner-francaise/pr-b30d405d-f5a2-445a-be41-29049f843823",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon EV08 - Ecarlate et Violet : Étincelles Déferlantes - Asmodee - cartes a collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/asmodee-booster-pokemon-ev08-ecarlate-et-violet-etincelles-deferlantes-asmodee-cartes-a-collectionner-francaise/pr-66243c30-c60f-49f0-953a-668df4970073",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon Méga-Évolution ME03 - Équilibre Parfait - Asmodee - cartes a collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/asmodee-booster-pokemon-mega-evolution-me03-equilibre-parfait-asmodee-cartes-a-collectionner-francaise/pr-538e929d-e226-49ae-93a5-8e9bac8d932e",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon Méga-Évolution ME04 - Chaos Ascendant - Asmodee - cartes a collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/asmodee-booster-pokemon-mega-evolution-me04-chaos-ascendant-asmodee-cartes-a-collectionner-francaise/pr-950eef93-bf39-4933-8a1a-a466d3090ebd",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon Méga-Évolution ME05 - Nuit Noire - Asmodee - cartes a collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/asmodee-booster-pokemon-mega-evolution-me05-nuit-noire-asmodee-cartes-a-collectionner-francaise/pr-b6dc7548-3b5a-4c0e-8f15-af54081bc9d5",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon Origine Perdue EB11 - Epée et Bouclier - Asmodee - Cartes à collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/asmodee-booster-pokemon-origine-perdue-eb11-epee-et-bouclier-asmodee-cartes-a-collectionner-francaise/pr-f462b08f-035d-464c-a831-def382a6f7ef",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Booster Pokémon Rivalités Destinées EV10 - Ecarlate et Violet - Asmodee - cartes a collectionner Française",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-booster-pokemon-rivalites-destinees-ev10-ecarlate-et-violet-asmodee-cartes-a-collectionner-francaise/pr-cdaa2df5-8ba4-46bf-be1a-7aa58ab9b2cb",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "EV08 : Pokémon EV08 : booster (Blister)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/ev08-pokemon-ev08-booster-blister-0820650559198",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pack Booster Etincelles Déferlantes Faille Paradoxe Écarlate et Violet",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-pack-booster-etincelles-deferlantes-faille-paradoxe-ecarlate-et-violet/pr-C1783335",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pack Booster série 3",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-pack-booster-serie-3/pr-C1856505",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV01 : Booster (Blister)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev01-booster-blister-0820650556456",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV03 Booster (Blister)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev03-booster-blister-0820650556715",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV06 : Booster (Display) (modèle aléatoire)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev06-booster-display-modele-aleatoire-0820650558351",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV09 : booster",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev09-booster-0196214107984",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV09 : booster (SLEEVE)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev09-booster-sleeve-0196214108042",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV10 : booster (SLEEVE) (modèle aléatoire)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev10-booster-sleeve-modele-aleatoire-0196214111028",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV10: booster",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev10-booster-0196214110960",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV12 : booster",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev12-booster-0196214126510",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon ME02 : booster (Display)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-me02-booster-display-0196214126107",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon ME03 : booster",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-me03-booster-0196214137134",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon ME04 : booster",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-me04-booster-0196214141056",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon ME05 : Booster",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-me05-booster-0196214142909",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Jeu de cartes à collectionner Bundle Écarlate et Violet - Évolutions Prismatiques 6 Boosters",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.auchan.fr/pokemon-jeu-de-cartes-a-collectionner-bundle-ecarlate-et-violet-evolutions-prismatiques-6-boosters/pr-f1c6dcfd-5982-4b5d-a962-eab65314c47d",
+    "prixMax": 37
+  },
+  {
+    "nom": "Lot de boosters Pokémon EV045 : Bundle 6b. Destinées de Paldea 24",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.e.leclerc/fp/lot-de-boosters-pokemon-ev045-bundle-6b-destinees-de-paldea-24-0820650557620",
+    "prixMax": 37
+  },
+  {
+    "nom": "Pack de 6 Boosters Collection 151",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.auchan.fr/pokemon-pack-de-6-boosters-collection-151/pr-C1770907",
+    "prixMax": 37
+  },
+  {
+    "nom": "Pokémon - Bundle de 6 Boosters - 30e Anniversaire - Asmodee - cartes à collectionner Française",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.auchan.fr/asmodee-pokemon-bundle-de-6-boosters-30e-anniversaire-asmodee-cartes-a-collectionner-francaise/pr-45029b9b-017d-42c1-ab4a-d3a6d9791d2f",
+    "prixMax": 37
+  },
+  {
+    "nom": "Pokémon - Bundle de 6 Boosters - ME05 Méga-Évolution - Nuit Noire - Asmodee - cartes à collectionner Française",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.auchan.fr/asmodee-pokemon-bundle-de-6-boosters-me05-mega-evolution-nuit-noire-asmodee-cartes-a-collectionner-francaise/pr-66565de4-c94f-4f5c-8c77-237b948078c3",
+    "prixMax": 37
+  },
+  {
+    "nom": "Pokémon : Bundle - 6 boosters",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.e.leclerc/fp/pokemon-bundle-6-boosters-0196214106154",
+    "prixMax": 37
+  },
+  {
+    "nom": "Pokémon : Bundle - 6 Boosters",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.e.leclerc/fp/pokemon-bundle-6-boosters-0820650556425",
+    "prixMax": 37
+  },
+  {
+    "nom": "- coffret ex special collection 5 boosters, 2 cartes promos sir, 1 cartes promo",
+    "type": "Coffret",
+    "url": "https://www.joueclub.fr/pokemon/pokemon-coffret-ex-special-collection-5-boosters-2-cartes-promos-sir-1-cartes-promo-0196214109186.html",
+    "prixMax": 35
+  },
+  {
+    "nom": "Coffret Boost x2 Day",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-coffret-boost-x2-day/pr-C1855271",
+    "prixMax": 35
+  },
+  {
+    "nom": "Coffret de cartes Nymphali-ex avec 4 boosters",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-coffret-de-cartes-nymphali-ex-avec-4-boosters/pr-409551b2-a1ad-4380-8226-f7e966789109",
+    "prixMax": 35
+  },
+  {
+    "nom": "Coffret de Collection",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-coffret-de-collection/pr-3b1f8290-09fe-4ba0-9336-e1ed514445c9",
+    "prixMax": 35
+  },
+  {
+    "nom": "Coffret dresseur série 3",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-coffret-dresseur-serie-3/pr-C1858016",
+    "prixMax": 35
+  },
+  {
+    "nom": "Coffret Ex Strater série 1",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-coffret-ex-strater-serie-1/pr-C1858020",
+    "prixMax": 35
+  },
+  {
+    "nom": "Coffret Poster Pokémon Evolutions Prismatiques EV08.5",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-coffret-poster-pokemon-evolutions-prismatiques-ev08-5/pr-C1828463",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : Coffret Académie de Combat",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-academie-de-combat-0820650557446",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : Coffret Académie de Combat V2",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-academie-de-combat-v2-0820650554247",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : Coffret Accessoires (5b)",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-accessoires-5b-0196214106024",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : Coffret ex Mars",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-ex-mars-0196214106598",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : coffret Novembre ex 4b.",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-novembre-ex-4b-0820650558917",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : coffret Octobre ex 4b",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-octobre-ex-4b-0196214119208",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : coffret Octobre ex 4b.",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-pokemon-coffret-octobre-ex-4b/pr-4df8f4d0-137e-4c6b-9816-e418c4c0d9cf",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : Coffret Poster",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-poster-0196214105423",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon : Coffret V Avril 2023",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-v-avril-2023-0820650555824",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon JCC - Coffret V Card Box - 25ème anniversaire",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/asmodee-pokemon-jcc-coffret-v-card-box-25eme-anniversaire/pr-C1433070",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon Q126 : Coffret EX (4 boosters)",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/pokemon-q126-coffret-ex-4-boosters-0196214131989",
+    "prixMax": 35
+  },
+  {
+    "nom": "Boîte d'entraînement Elite 30e anniversaire",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/pokemon-boite-d-entrainement-elite-30e-anniversaire/pr-48e3cb7e-6b54-447f-a4a0-66175cf3cfb9",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Cartes Pokémon Dresseur d'élite EV06, Écarlate et Violet - Mascarade Crépusculaire",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/pokemon-coffret-cartes-pokemon-dresseur-d-elite-ev06-ecarlate-et-violet-mascarade-crepusculaire/pr-C1786262",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Dresseur d'Élite Héros Transcendant",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/pokemon-coffret-dresseur-d-elite-heros-transcendant/pr-C1855278",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Pokemon dresseur d'Elite EV06 Ecarlate et Violet - Mascarade Crépusculaire",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/asmodee-coffret-pokemon-dresseur-d-elite-ev06-ecarlate-et-violet-mascarade-crepusculaire/pr-09982d2e-79b6-4ac3-a9c9-2219b56553d4",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Pokemon dresseur d'Elite ME04 Méga-Évolution - Chaos Ascendant - cartes a collectionner Française",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/asmodee-coffret-pokemon-dresseur-d-elite-me04-mega-evolution-chaos-ascendant-cartes-a-collectionner-francaise/pr-2924102a-6623-4c8a-b8a4-bcda3aedc822",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Pokemon dresseur d'Elite ME3 Méga-Évolutions - Équilibre Parfait - cartes a collectionner Française",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/asmodee-coffret-pokemon-dresseur-d-elite-me3-mega-evolutions-equilibre-parfait-cartes-a-collectionner-francaise/pr-f69fa2cd-d711-493d-ab5d-a1b8ffd387c2",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Pokémon Elite Trainer Box Epée & Bouclier 11",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/coffret-pokemon-elite-trainer-box-epee-bouclier-11-0820650554629",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon : coffret Dresseur d'Elite Nouveau Bloc",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-dresseur-d-elite-nouveau-bloc-0820650556784",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon : Coffret Dresseur d'Elite Q1 2024",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-dresseur-d-elite-q1-2024-0820650557637",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon : Coffret Dresseur d'Elite Q2 2024",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-dresseur-d-elite-q2-2024-0820650558696",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon : Coffret Dresseur d'Elite Q3 2025 V1",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-dresseur-d-elite-q3-2025-v1-0196214113626",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon coffret dresseur élite - 25ème anniversaire",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/pokemon-pokemon-coffret-dresseur-elite-25eme-anniversaire/pr-C1433025",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon EB12.5 : Coffret Dresseur d'Élite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-eb12-5-coffret-dresseur-d-elite-0820650555596",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon EV06 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-ev06-coffret-dresseur-d-elite-0820650558467",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon EV09 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-ev09-coffret-dresseur-d-elite-0196214108097",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon EV10 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-ev10-coffret-dresseur-d-elite-0196214111073",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon EV11 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-ev11-coffret-dresseur-d-elite-0196214114852",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon ME02 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-me02-coffret-dresseur-d-elite-0196214124820",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon ME03 coffret Dresseur Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-me03-coffret-dresseur-elite-0196214136380",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon ME04 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-me04-coffret-dresseur-d-elite-0196214139961",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon ME05 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-me05-coffret-dresseur-d-elite-0196214142145",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon ME06 : coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-me06-coffret-dresseur-d-elite-0196214143913",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon Q126 : Coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-q126-coffret-dresseur-d-elite-0196214132481",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret deluxe Premiers Partenaires avec Pin's",
+    "type": "Coffret Pin's / Deluxe",
+    "url": "https://www.auchan.fr/pokemon-coffret-deluxe-premiers-partenaires-avec-pin-s/pr-C1855273",
+    "prixMax": 35
+  },
+  {
+    "nom": "Pokémon Q126 : DELUXE pin box (5 boosters + pins)",
+    "type": "Coffret Pin's / Deluxe",
+    "url": "https://www.e.leclerc/fp/pokemon-q126-deluxe-pin-box-5-boosters-pins-0196214130975",
+    "prixMax": 35
+  },
+  {
+    "nom": "- coffret collection premium ampibidou ex de mashynn",
+    "type": "Coffret Premium",
+    "url": "https://www.joueclub.fr/pokemon/pokemon-coffret-collection-premium-ampibidou-ex-de-mashynn-0196214109322.html",
+    "prixMax": 60
+  },
+  {
+    "nom": "- coffret premium - eaux florissantes",
+    "type": "Coffret Premium",
+    "url": "https://www.joueclub.fr/pokemon/pokemon-coffret-premium-eaux-florissantes-0196214123526.html",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Pokemon 30e Anniversaire Amphinobi EX - Collection Premium - 4 Boosters - Cartes à collectionner Françai",
+    "type": "Coffret Premium",
+    "url": "https://www.auchan.fr/asmodee-coffret-pokemon-30e-anniversaire-amphinobi-ex-collection-premium-4-boosters-cartes-a-collectionner-francaise/pr-306d7892-08bb-4572-b807-4e3812593935",
+    "prixMax": 60
+  },
+  {
+    "nom": "Coffret Pokemon Méga Zygarde EX PV 310 - Collection Premium - 8 Boosters - Cartes à collectionner Française",
+    "type": "Coffret Premium",
+    "url": "https://www.auchan.fr/asmodee-coffret-pokemon-mega-zygarde-ex-pv-310-collection-premium-8-boosters-cartes-a-collectionner-francaise/pr-f1871b7f-97d0-462d-8ccc-078a7d5bcef6",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon : Coffret Premium",
+    "type": "Coffret Premium",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-premium-0196214109322",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon : Coffret Premium Novembre 2024",
+    "type": "Coffret Premium",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-premium-novembre-2024-0820650558924",
+    "prixMax": 60
+  },
+  {
+    "nom": "Pokémon : Coffret Super Premium Collection",
+    "type": "Coffret Super Premium",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-super-premium-collection-0196214106079",
+    "prixMax": 100
+  },
+  {
+    "nom": "Pokémon ev3.5 : coffret ultra prem mew-ex oct 23",
+    "type": "Coffret Ultra Premium (UPC)",
+    "url": "https://www.auchan.fr/asmodee-pokemon-ev3-5-coffret-ultra-prem-mew-ex-oct-23/pr-C1771794",
+    "prixMax": 140
+  },
+  {
+    "nom": "Pokémon Ev3.5 : Coffret Ultra Prem Mew-Ex Oct 23",
+    "type": "Coffret Ultra Premium (UPC)",
+    "url": "https://www.e.leclerc/fp/pokemon-ev3-5-coffret-ultra-prem-mew-ex-oct-23-0820650556418",
+    "prixMax": 140
+  },
+  {
+    "nom": "display demi display me3 scellé",
+    "type": "Demi-display",
+    "url": "https://www.auchan.fr/pokemon-display-demi-display-me3-scelle/pr-7773e842-1f7e-4cd1-ac8a-684cd5537945",
+    "prixMax": 110
+  },
+  {
+    "nom": "jeu de cartes à collectionner demi-display scarlet violet ev10",
+    "type": "Demi-display",
+    "url": "https://www.auchan.fr/pokemon-jeu-de-cartes-a-collectionner-demi-display-scarlet-violet-ev10/pr-5573bd95-008c-436e-b8d5-557ba6d57bd5",
+    "prixMax": 110
+  },
+  {
+    "nom": "Display de 36 Boosters Pokémon EB11 - Epée et Bouclier 11 - Origine Perdue - Asmodee",
+    "type": "Display 36 boosters",
+    "url": "https://www.auchan.fr/asmodee-display-de-36-boosters-pokemon-eb11-epee-et-bouclier-11-origine-perdue-asmodee/pr-432a0b09-e6c3-432f-a805-7b5265470095",
+    "prixMax": 220
+  },
+  {
+    "nom": "Display de 36 Boosters Pokémon ME03 Méga-Évolution - Équilibre Parfait - Asmodee - cartes a collectionner França",
+    "type": "Display 36 boosters",
+    "url": "https://www.auchan.fr/asmodee-display-de-36-boosters-pokemon-me03-mega-evolution-equilibre-parfait-asmodee-cartes-a-collectionner-francaise/pr-a831ca72-0630-4765-9b55-eee3b1238cba",
+    "prixMax": 220
+  },
+  {
+    "nom": "Display de 36 Boosters Pokémon ME05 Méga-Évolution - Nuit Noire - Asmodee - cartes a collectionner Française",
+    "type": "Display 36 boosters",
+    "url": "https://www.auchan.fr/asmodee-display-de-36-boosters-pokemon-me05-mega-evolution-nuit-noire-asmodee-cartes-a-collectionner-francaise/pr-46924c2c-4bc2-44dd-b463-fe262d3f4112",
+    "prixMax": 220
+  },
+  {
+    "nom": "jeu de cartes à collectionner display flammes obsidiennes ev03 36 boosters",
+    "type": "Display 36 boosters",
+    "url": "https://www.auchan.fr/pokemon-jeu-de-cartes-a-collectionner-display-flammes-obsidiennes-ev03-36-boosters/pr-0ff0997b-5faf-46f2-9488-ba8ab9fb0850",
+    "prixMax": 220
+  },
+  {
+    "nom": "Duopack - pokemon - chaos ascendant & nuit noire - me04 & me05",
+    "type": "Duopack",
+    "url": "https://www.auchan.fr/pokemon-duopack-pokemon-chaos-ascendant-nuit-noire-me04-me05/pr-9bf96138-d377-41b5-b956-410edf57aa68",
+    "prixMax": 15
+  },
+  {
+    "nom": "paquet de cartes à collectionner pokemon 30e anniversaire 2 boosters",
+    "type": "Duopack",
+    "url": "https://www.auchan.fr/pokemon-paquet-de-cartes-a-collectionner-pokemon-30e-anniversaire-2-boosters/pr-b4ac53b8-8864-43fe-ba9d-839949e1b678",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon - Duopack Chaos Ascendant et Nuit Noire + 3 cartes promos",
+    "type": "Duopack",
+    "url": "https://www.auchan.fr/pokemon-pokemon-duopack-chaos-ascendant-et-nuit-noire-3-cartes-promos/pr-21f6af5f-422a-465d-9126-29d0e8bcc55c",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon - Pack 2 boosters Chaos Ascendant et Nuit Noire + 3 cartes promos",
+    "type": "Duopack",
+    "url": "https://www.e.leclerc/fp/pokemon-pack-2-boosters-chaos-ascendant-et-nuit-noire-3-cartes-promos-0196214155992",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon : Pack 2 boosters (Blister CHECKLANE)",
+    "type": "Duopack",
+    "url": "https://www.e.leclerc/fp/pokemon-pack-2-boosters-blister-checklane-0196214141926",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon : pack 2 boosters (Blister)",
+    "type": "Duopack",
+    "url": "https://www.e.leclerc/fp/pokemon-pack-2-boosters-blister-0196214134591",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokemon Coffret Duopack 2 Boosters de 10 cartes a collectionner + Carte Mimiqui, Ectoplasma, Marshadow - Asmodee",
+    "type": "Duopack",
+    "url": "https://www.auchan.fr/asmodee-pokemon-coffret-duopack-2-boosters-de-10-cartes-a-collectionner-carte-mimiqui-ectoplasma-marshadow-asmodee/pr-71ab83dd-fa4e-4305-8821-0b69ac123ea6",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokemon ME04/ME05 - Coffret Duopack : 2 Boosters de 10 cartes a collectionner Française + Carte Zarude - Asmodee",
+    "type": "Duopack",
+    "url": "https://www.auchan.fr/asmodee-pokemon-me04-me05-coffret-duopack-2-boosters-de-10-cartes-a-collectionner-francaise-carte-zarude-asmodee/pr-effac4de-62c0-4e36-8129-75dd73c7a6b4",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon Pack 2 boosters",
+    "type": "Duopack",
+    "url": "https://www.e.leclerc/fp/pokemon-pack-2-boosters-0196214131798",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon : Mini Pokébox",
+    "type": "Mini Pokébox",
+    "url": "https://www.e.leclerc/fp/pokemon-mini-pokebox-0196214139275",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon : Mini Pokébox",
+    "type": "Mini Pokébox",
+    "url": "https://www.e.leclerc/fp/pokemon-mini-pokebox-0820650550874",
+    "prixMax": 15
+  },
+  {
+    "nom": "boîte mini-tin psiana 2 boosters",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/pokemon-boite-mini-tin-psiana-2-boosters/pr-6033d168-35d1-4c9c-b730-3014c170b1a0",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon 30e Anniversaire - Lokhlass Version Jour - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-30e-anniversaire-lokhlass-version-jour-asmodee-cartes-a-collectionner-francaise/pr-98f38e3f-e38e-44f8-9143-682395adddf0",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon Illumis : Aligatueur et Rozbouton - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-illumis-aligatueur-et-rozbouton-asmodee-cartes-a-collectionner-francaise/pr-a810f4b4-8d2e-4391-b4cf-e2ce667d23df",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon Illumis : Drattak et Hélionceau - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-illumis-drattak-et-helionceau-asmodee-cartes-a-collectionner-francaise/pr-8e0f0cc3-d7ce-4804-9f41-fc4db5a818b2",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon Illumis : Gallame et Mucuscule - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-illumis-gallame-et-mucuscule-asmodee-cartes-a-collectionner-francaise/pr-ff6884e1-6aad-4b86-8e2f-4ec47dedbfdc",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon Illumis : Méganium et Mistigrix - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-illumis-meganium-et-mistigrix-asmodee-cartes-a-collectionner-francaise/pr-b5baf508-c557-44a9-af89-874c9dc3ba8b",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon Illumis : Roitiflam et Sépiatop - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-illumis-roitiflam-et-sepiatop-asmodee-cartes-a-collectionner-francaise/pr-ff8970ab-e575-4de6-9092-a0138cfc4620",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon ME01 Méga Evolution : Méga-Florizarre - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-me01-mega-evolution-mega-florizarre-asmodee-cartes-a-collectionner-francaise/pr-c687bab7-349b-4e18-9e7a-c060575042ba",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon ME01 Méga Evolution : Méga-Kangourex - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-me01-mega-evolution-mega-kangourex-asmodee-cartes-a-collectionner-francaise/pr-5c8f25f7-62ca-4a88-ba8b-af8ad2139ebc",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon ME01 Méga Evolution : Méga-Latias - Asmodee - cartes à collectionner Française",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-me01-mega-evolution-mega-latias-asmodee-cartes-a-collectionner-francaise/pr-cf7935e7-55f7-4e93-b9fb-24bb1c70c1c8",
+    "prixMax": 13
+  },
+  {
+    "nom": "Mini-Tin Pokémon ME2.5 Méga Evolution : Héros Transcendants : Zorua et Nigosier - Asmodee",
+    "type": "Mini tin",
+    "url": "https://www.auchan.fr/asmodee-mini-tin-pokemon-me2-5-mega-evolution-heros-transcendants-zorua-et-nigosier-asmodee/pr-3d784015-592f-4fd0-9eb8-1dda36e723e5",
+    "prixMax": 13
+  },
+  {
+    "nom": "Pokémon : Mini tin",
+    "type": "Mini tin",
+    "url": "https://www.e.leclerc/fp/pokemon-mini-tin-0196214105560",
+    "prixMax": 13
+  },
+  {
+    "nom": "Pokémon : Mini tin",
+    "type": "Mini tin",
+    "url": "https://www.e.leclerc/fp/pokemon-mini-tin-0820650558757",
+    "prixMax": 13
+  },
+  {
+    "nom": "Pokémon : Portfolio (A4-9 pochettes) + 5 boosters",
+    "type": "Portfolio + boosters",
+    "url": "https://www.e.leclerc/fp/pokemon-portfolio-a4-9-pochettes-5-boosters-0196214105096",
+    "prixMax": 30
+  },
+  {
+    "nom": "Pokémon : Portfolio (A4) + 5 boosters (V1)",
+    "type": "Portfolio + boosters",
+    "url": "https://www.e.leclerc/fp/pokemon-portfolio-a4-5-boosters-v1-0196214113909",
+    "prixMax": 30
+  },
+  {
+    "nom": "Pokémon : Portfolio (A4) + 5 boosters (Visuel 2)",
+    "type": "Portfolio + boosters",
+    "url": "https://www.e.leclerc/fp/pokemon-portfolio-a4-5-boosters-visuel-2-0196214113954",
+    "prixMax": 30
+  },
+  {
+    "nom": "Pokebox Méga Ectoplasma EX 350 - Méga Clair de Lune - Carte à collectionner Pokemon Française - Boite métal",
+    "type": "Tin / Pokébox",
+    "url": "https://www.auchan.fr/asmodee-pokebox-mega-ectoplasma-ex-350-mega-clair-de-lune-carte-a-collectionner-pokemon-francaise-boite-metal/pr-ffa6d808-c5f7-422d-a9cb-61f4cad6ba35",
+    "prixMax": 26
+  },
+  {
+    "nom": "Pokebox Visu 1 2026",
+    "type": "Tin / Pokébox",
+    "url": "https://www.auchan.fr/pokemon-pokebox-visu-1-2026/pr-C1855277",
+    "prixMax": 26
+  },
+  {
+    "nom": "Pokebox Visu 3 2026",
+    "type": "Tin / Pokébox",
+    "url": "https://www.auchan.fr/pokemon-pokebox-visu-3-2026/pr-C1855274",
+    "prixMax": 26
+  },
+  {
+    "nom": "Pokémon : Pokébox",
+    "type": "Tin / Pokébox",
+    "url": "https://www.e.leclerc/fp/pokemon-pokebox-0196214130807",
+    "prixMax": 26
+  },
+  {
+    "nom": "Pokémon : Pokébox Q3 2025 (Visuel 2)",
+    "type": "Tin / Pokébox",
+    "url": "https://www.e.leclerc/fp/pokemon-pokebox-q3-2025-visuel-2-0196214119765",
+    "prixMax": 26
+  },
+  {
+    "nom": "Coffret Pokemon 3 Boosters - Collection Illustration Premiers Partenaires - Série 3",
+    "type": "Tripack",
+    "url": "https://www.auchan.fr/asmodee-coffret-pokemon-3-boosters-collection-illustration-premiers-partenaires-serie-3/pr-0f7adf24-fea9-4bdc-96c6-ccddb40e192a",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon : Coffret ex Juin Start 2 (3 boosters)",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-ex-juin-start-2-3-boosters-0196214139770",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon : Coffret ex Start 1 (3 boosters)",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-ex-start-1-3-boosters-0196214134966",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon : Coffret ex Start 3 (3 boosters)",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-ex-start-3-3-boosters-0196214141612",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon EV07 : pack 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-ev07-pack-3-boosters-0820650559051",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon EV09 : pack 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-ev09-pack-3-boosters-0196214108059",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon EV10 : pack 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-ev10-pack-3-boosters-0196214111035",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon ME04 : pack 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-me04-pack-3-boosters-0196214140172",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon ME05 : Pack 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-me05-pack-3-boosters-0196214142411",
+    "prixMax": 21
+  }
 ]
