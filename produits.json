@@ -126,6 +126,12 @@
     "prixMax": 6.5
   },
   {
+    "nom": "Pokémon EV11 : booster (SLEEVE)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev11-booster-sleeve-0196214115576",
+    "prixMax": 6.5
+  },
+  {
     "nom": "Pokémon EV12 : booster",
     "type": "Booster",
     "url": "https://www.e.leclerc/fp/pokemon-ev12-booster-0196214126510",
@@ -216,6 +222,12 @@
     "prixMax": 35
   },
   {
+    "nom": "Coffret Académie de Combat Pokémon 2nd édition",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/pokemon-coffret-academie-de-combat-pokemon-2nd-edition/pr-C1490619",
+    "prixMax": 35
+  },
+  {
     "nom": "Coffret Boost x2 Day",
     "type": "Coffret",
     "url": "https://www.auchan.fr/pokemon-coffret-boost-x2-day/pr-C1855271",
@@ -249,6 +261,12 @@
     "nom": "Coffret Poster Pokémon Evolutions Prismatiques EV08.5",
     "type": "Coffret",
     "url": "https://www.auchan.fr/pokemon-coffret-poster-pokemon-evolutions-prismatiques-ev08-5/pr-C1828463",
+    "prixMax": 35
+  },
+  {
+    "nom": "Nanoblock Pokemon Coffret type Electrique",
+    "type": "Coffret",
+    "url": "https://www.e.leclerc/fp/nanoblock-pokemon-coffret-type-electrique-4972825223642",
     "prixMax": 35
   },
   {
