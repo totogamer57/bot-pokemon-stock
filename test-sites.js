@@ -1,6 +1,7 @@
 // Test unique : Playwright (Chromium headless) peut-il lire ces sites depuis GitHub ? Aucun contournement.
-// Écrit le résultat dans test-sites.log.
-import { writeFileSync } from 'node:fs';
+// Lancé toutes les 5 min par GitHub. Écrit test-sites.log (seulement si ça change) et prévient Discord quand un site s'ouvre ou se ferme.
+import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { envoyer } from './alerte.js';
 import { chromium } from 'playwright-core';
 
 const SITES = {
@@ -10,7 +11,7 @@ const SITES = {
   'Smyths Toys': 'https://www.smythstoys.com/fr/fr-fr/search?text=pokemon%20coffret',
 };
 const navigateur = await chromium.launch();
-const lignes = [`Test du ${new Date().toISOString()}`];
+const lignes = [];
 for (const [nom, url] of Object.entries(SITES)) {
   const page = await navigateur.newPage({ locale: 'fr-FR' });
   try {
@@ -28,4 +29,10 @@ for (const [nom, url] of Object.entries(SITES)) {
 }
 await navigateur.close();
 console.log(lignes.join('\n'));
-writeFileSync('test-sites.log', lignes.join('\n') + '\n');
+// on ne compare que OK/BLOQUE par site (pas les détails), pour n'écrire et n'alerter que s'il y a du nouveau
+const resume = (t) => Object.fromEntries(t.split('\n').map((l) => l.match(/^(OK|BLOQUE|ERREUR)\s+(.+?) :/)).filter(Boolean).map((m) => [m[2], m[1] === 'OK']));
+const avant = resume(existsSync('test-sites.log') ? readFileSync('test-sites.log', 'utf8') : '');
+const maintenant = resume(lignes.join('\n'));
+const changes = Object.keys(maintenant).filter((n) => avant[n] !== undefined && avant[n] !== maintenant[n]);
+for (const n of changes) await envoyer({ content: maintenant[n] ? `🔓 **${n}** est de nouveau lisible par le bot depuis GitHub !` : `🔒 ${n} bloque de nouveau le bot.` });
+if (JSON.stringify(avant) !== JSON.stringify(maintenant)) writeFileSync('test-sites.log', `Dernier changement : ${new Date().toISOString()}\n` + lignes.join('\n') + '\n');
