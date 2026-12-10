@@ -139,6 +139,8 @@ async function boucle(s) {
 const navigateur = await chromium.launchPersistentContext('.profil-navigateur', {
   channel: 'msedge', headless: false, locale: 'fr-FR', viewport: null,
 });
+// Edge fermé ou planté : on quitte (lancer-navigateur.bat le relance) au lieu de croire à une vérif
+navigateur.on('close', () => { console.log('❌ Edge fermé : redémarrage'); process.exit(1); });
 console.log(`Surveillance de ${SITES.map((s) => s.nom).join(', ')} toutes les ${MINUTES} min. Laisse la fenêtre Edge ouverte.`);
 for (const s of SITES) s.page = await navigateur.newPage();
 await navigateur.pages()[0]?.close().catch(() => {}); // onglet vide du départ
