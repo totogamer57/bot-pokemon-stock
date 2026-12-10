@@ -37,7 +37,10 @@ const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 const heure = () => new Date().toLocaleTimeString('fr-FR');
 
 // page de vérification anti-robot ? (texte visible + titre seulement : le HTML contient souvent "recaptcha" pour rien)
-const MOTS = /just a moment|un instant|pardon our interruption|captcha|v[ée]rifi(ez|cation)[^.]{0,30}humain|verify you are human|are you a robot|contr[ôo]le de routine|access denied|acc[èe]s refus[ée]|v[ée]rification de s[ée]curit[ée]/i;
+const MOTS = /just a moment|un instant|pardon our interruption|captcha|v[ée]rifi(ez|cation)[^.]{0,30}humain|verify you are human|are you a robot|contr[ôo]le de routine|v[ée]rification de s[ée]curit[ée]/i;
+// accès refusé sans vérif à faire : rien à cliquer, on réessaie plus tard sans te déranger
+const REFUS = /access denied|acc[èe]s refus[ée]|you have been blocked|vous avez [ée]t[ée] bloqu[ée]/i;
+const refuse = (page) => page.evaluate(() => document.title + ' ' + (document.body?.innerText ?? '').slice(0, 800)).then((t) => REFUS.test(t) && !/captcha|robot|humain|human/i.test(t)).catch(() => false);
 const CADRES = /captcha-delivery|hcaptcha\.com|challenges\.cloudflare|_Incapsula_|perimeterx|px-captcha|arkoselabs/i;
 async function bloque(page, statut) {
   const [titre, texte] = await page.evaluate(() => [document.title, (document.body?.innerText ?? '').slice(0, 1500)]).catch(() => ['', '']);
