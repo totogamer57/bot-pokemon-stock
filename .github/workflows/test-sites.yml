@@ -1,0 +1,24 @@
+name: Test sites Playwright (une fois)
+on:
+  push:
+    paths: [test-sites.js]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --omit=dev --ignore-scripts || npm i playwright-core
+      - run: npx playwright-core install --with-deps chromium
+      - run: node test-sites.js
+      - run: |
+          git config user.name "bot-stock"
+          git config user.email "bot-stock@users.noreply.github.com"
+          git add test-sites.log
+          git commit -m "resultat test sites" && git pull --rebase -q && git push
