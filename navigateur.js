@@ -11,7 +11,7 @@ import { alerter, envoyer, euros } from './alerte.js';
 
 const MINUTES = Number(process.env.INTERVALLE_MINUTES) || 5;
 const LIEN_PC = 'https://remotedesktop.google.com/access'; // Bureau à distance Chrome (à installer une fois)
-const SITES = [
+const TOUS = [
   { nom: 'King Jouet', lien: /king-jouet\.com\/jeu-jouet\/.*\/ref-\d+-[^/]+\.htm$/,
     recherches: [1, 2, 3].map((n) => `https://www.king-jouet.com/jeux-jouets/Pokemon/page${n}.htm`) },
   { nom: 'Fnac', lien: /fnac\.com\/[^/]*Pokemon[^/]*\/a\d+/i,
@@ -24,6 +24,8 @@ const SITES = [
     recherches: ['pokemon coffret', 'pokemon booster', 'pokemon display'].map((q) => `https://www.smythstoys.com/fr/fr-fr/search?text=${encodeURIComponent(q)}`) },
 ];
 
+// MAGASINS="Fnac,Carrefour" dans .env pour n'en surveiller que certains
+const SITES = TOUS.filter((s) => !process.env.MAGASINS || process.env.MAGASINS.split(',').some((m) => s.nom.toLowerCase().includes(m.trim().toLowerCase())));
 const lire = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : d);
 const produits = lire('produits-navigateur.json', []); // [{site, nom, type, url, prixMax}]
 const etat = lire('etat-navigateur.json', {}); // url -> déjà alerté (en stock au bon prix)
@@ -36,9 +38,14 @@ const heure = () => new Date().toLocaleTimeString('fr-FR');
 
 // page de vérification anti-robot ? (texte visible + titre seulement : le HTML contient souvent "recaptcha" pour rien)
 const MOTS = /just a moment|un instant|pardon our interruption|captcha|v[ée]rifi(ez|cation)[^.]{0,30}humain|verify you are human|are you a robot|contr[ôo]le de routine|access denied|acc[èe]s refus[ée]|v[ée]rification de s[ée]curit[ée]/i;
+const CADRES = /captcha-delivery|hcaptcha\.com|challenges\.cloudflare|_Incapsula_|perimeterx|px-captcha|arkoselabs/i;
 async function bloque(page, statut) {
-  const texte = await page.evaluate(() => document.title + ' ' + (document.body?.innerText ?? '').slice(0, 1500)).catch(() => '');
-  return MOTS.test(texte) || ((statut === 403 || statut === 429) && texte.length < 1500);
+  const [titre, texte] = await page.evaluate(() => [document.title, (document.body?.innerText ?? '').slice(0, 1500)]).catch(() => ['', '']);
+  if (MOTS.test(titre + ' ' + texte)) return true;
+  if (page.frames().some((f) => f !== page.mainFrame() && CADRES.test(f.url()))) return true; // vérif dans un cadre (DataDome, Cloudflare...)
+  const hote = new URL(page.url()).hostname.replace(/^www\./, '');
+  if ((titre === hote || titre === '') && texte.trim().length < 300) return true; // page quasi vide = page de blocage
+  return (statut === 403 || statut === 429) && texte.length < 1500;
 }
 
 // ouvre une page ; si une vérif apparaît : 20 s pour qu'elle passe seule, sinon Discord + attente de toi
@@ -74,6 +81,7 @@ async function decouvrir(s, page) {
     try {
       await ouvrir(s, page, r);
       const liens = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => [a.href.split(/[?#]/)[0], (a.innerText || a.title || '').trim()]));
+      const avant = produits.length;
       for (const [url, texte] of liens) {
         if (!s.lien.test(url) || produits.some((p) => p.url === url)) continue;
         // nom = le plus long morceau de l'adresse (ex. coffret-pokemon-dresseur-d-elite-...), sinon le texte du lien
@@ -84,6 +92,7 @@ async function decouvrir(s, page) {
         produits.push({ site: s.nom, nom: nom.slice(0, 120), type: t.type, url, prixMax: t.prixMax });
         console.log(`➕ ${s.nom} : ${nom.slice(0, 80)} (${t.type}, max ${t.prixMax} €)`);
       }
+      console.log(`🔎 ${s.nom} : « ${(await page.title()).slice(0, 50)} », ${liens.filter(([u]) => s.lien.test(u)).length} liens produits, ${produits.length - avant} nouveaux`);
     } catch (e) { console.log(`⚠️ ${s.nom} recherche : ${e.message.split('\n')[0]}`); await reparer(s, e); }
     await pause(3000);
   }

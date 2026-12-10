@@ -1,3 +1,5 @@
 node_modules/
 .env
 .profil-navigateur/
+produits-navigateur.json
+etat-navigateur.json
