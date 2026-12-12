@@ -414,6 +414,12 @@
     "prixMax": 60
   },
   {
+    "nom": "Pokémon : Coffret Dresseur d'Elite",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-dresseur-d-elite-0196214105140",
+    "prixMax": 60
+  },
+  {
     "nom": "Pokémon : coffret Dresseur d'Elite Nouveau Bloc",
     "type": "Coffret Dresseur d'Élite (ETB)",
     "url": "https://www.e.leclerc/fp/pokemon-coffret-dresseur-d-elite-nouveau-bloc-0820650556784",
@@ -840,6 +846,18 @@
     "prixMax": 21
   },
   {
+    "nom": "Lot de cartes à collectionner EV10 Rivalités Destinées, 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.auchan.fr/pokemon-lot-de-cartes-a-collectionner-ev10-rivalites-destinees-3-boosters/pr-6838f465-9403-400d-9f66-4806b505a87c",
+    "prixMax": 21
+  },
+  {
+    "nom": "paquet de cartes à jouer 3 boosters Lost Origin",
+    "type": "Tripack",
+    "url": "https://www.auchan.fr/pokemon-paquet-de-cartes-a-jouer-3-boosters-lost-origin/pr-C1571129",
+    "prixMax": 21
+  },
+  {
     "nom": "Pokémon : Coffret ex Juin Start 2 (3 boosters)",
     "type": "Tripack",
     "url": "https://www.e.leclerc/fp/pokemon-coffret-ex-juin-start-2-3-boosters-0196214139770",
@@ -873,6 +891,12 @@
     "nom": "Pokémon EV10 : pack 3 boosters",
     "type": "Tripack",
     "url": "https://www.e.leclerc/fp/pokemon-ev10-pack-3-boosters-0196214111035",
+    "prixMax": 21
+  },
+  {
+    "nom": "Pokémon ME01 : pack 3 boosters",
+    "type": "Tripack",
+    "url": "https://www.e.leclerc/fp/pokemon-me01-pack-3-boosters-0196214115118",
     "prixMax": 21
   },
   {
