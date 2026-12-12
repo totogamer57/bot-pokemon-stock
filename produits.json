@@ -12,6 +12,12 @@
     "prixMax": 6.5
   },
   {
+    "nom": "Booster de cartes Pokémon Épée et Bouclier : Astres Radieux",
+    "type": "Booster",
+    "url": "https://www.auchan.fr/pokemon-booster-de-cartes-pokemon-epee-et-bouclier-astres-radieux/pr-8e126247-3e29-4a5d-951c-3a96b484c28f",
+    "prixMax": 6.5
+  },
+  {
     "nom": "Booster de cartes Pokémon Scarlet ex 5 cartes",
     "type": "Booster",
     "url": "https://www.auchan.fr/pokemon-booster-de-cartes-pokemon-scarlet-ex-5-cartes/pr-11f51cfa-8e4d-435e-92bf-95b25ef5ba49",
@@ -129,6 +135,12 @@
     "nom": "Pokémon EV11 : booster (SLEEVE)",
     "type": "Booster",
     "url": "https://www.e.leclerc/fp/pokemon-ev11-booster-sleeve-0196214115576",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Pokémon EV11 : Ecaralate et violet 11 Mega evolution : booster (modèle aléatoire)",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/pokemon-ev11-ecaralate-et-violet-11-mega-evolution-booster-modele-aleatoire-0196214115927",
     "prixMax": 6.5
   },
   {
@@ -270,6 +282,12 @@
     "prixMax": 35
   },
   {
+    "nom": "MATTEL Coffret Centre Pokemon De La Foret",
+    "type": "Coffret",
+    "url": "https://www.auchan.fr/mattel-coffret-centre-pokemon-de-la-foret/pr-C1746779",
+    "prixMax": 35
+  },
+  {
     "nom": "Nanoblock Pokemon Coffret type Electrique",
     "type": "Coffret",
     "url": "https://www.e.leclerc/fp/nanoblock-pokemon-coffret-type-electrique-4972825223642",
@@ -387,6 +405,12 @@
     "nom": "Coffret Pokémon Elite Trainer Box Epée & Bouclier 11",
     "type": "Coffret Dresseur d'Élite (ETB)",
     "url": "https://www.e.leclerc/fp/coffret-pokemon-elite-trainer-box-epee-bouclier-11-0820650554629",
+    "prixMax": 60
+  },
+  {
+    "nom": "Jeu de carte à collectionner Coffret Dresseur d'élite EV11 Méga-Évolution 9 boosters 1 pack",
+    "type": "Coffret Dresseur d'Élite (ETB)",
+    "url": "https://www.auchan.fr/pokemon-jeu-de-carte-a-collectionner-coffret-dresseur-d-elite-ev11-mega-evolution-9-boosters-1-pack/pr-89aa2d07-ef57-46ae-86fa-fee2fb498f4a",
     "prixMax": 60
   },
   {
@@ -534,6 +558,12 @@
     "prixMax": 60
   },
   {
+    "nom": "Pokémon : Coffret Premium Novembre 2025",
+    "type": "Coffret Premium",
+    "url": "https://www.e.leclerc/fp/pokemon-coffret-premium-novembre-2025-0196214118843",
+    "prixMax": 60
+  },
+  {
     "nom": "Pokémon : Coffret Super Premium Collection",
     "type": "Coffret Super Premium",
     "url": "https://www.e.leclerc/fp/pokemon-coffret-super-premium-collection-0196214106079",
@@ -562,6 +592,12 @@
     "type": "Demi-display",
     "url": "https://www.auchan.fr/pokemon-jeu-de-cartes-a-collectionner-demi-display-scarlet-violet-ev10/pr-5573bd95-008c-436e-b8d5-557ba6d57bd5",
     "prixMax": 110
+  },
+  {
+    "nom": "Cartes à collectionner Pokémon EB11 Booster Display Modèle aléatoire",
+    "type": "Display 36 boosters",
+    "url": "https://www.auchan.fr/pokemon-cartes-a-collectionner-pokemon-eb11-booster-display-modele-aleatoire/pr-77dc135c-c181-4cde-9f5e-e3ee37e55716",
+    "prixMax": 220
   },
   {
     "nom": "Display de 36 Boosters Pokémon EB11 - Epée et Bouclier 11 - Origine Perdue - Asmodee",
@@ -621,6 +657,12 @@
     "nom": "Pokémon : pack 2 boosters (Blister)",
     "type": "Duopack",
     "url": "https://www.e.leclerc/fp/pokemon-pack-2-boosters-blister-0196214134591",
+    "prixMax": 15
+  },
+  {
+    "nom": "Pokémon : Pack 2 boosters + 3c.p (Blister)",
+    "type": "Duopack",
+    "url": "https://www.e.leclerc/fp/pokemon-pack-2-boosters-3c-p-blister-0196214106543",
     "prixMax": 15
   },
   {
