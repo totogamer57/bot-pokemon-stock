@@ -1,10 +1,13 @@
 name: Verif stock Pokemon
 on:
   schedule:
-    - cron: '*/5 * * * *'   # toutes les 5 min (GitHub peut avoir quelques minutes de retard)
+    - cron: '*/5 * * * *'   # secours : GitHub en saute beaucoup, la vraie boucle est la derniere etape
   workflow_dispatch:         # bouton "Run workflow" pour tester
+  push:
+    paths: [.github/workflows/stock.yml]   # relance la boucle quand ce fichier change
 permissions:
   contents: write
+  actions: write   # pour relancer le passage suivant
 concurrency: verif
 jobs:
   verif:
@@ -27,3 +30,9 @@ jobs:
           git config user.email "bot-stock@users.noreply.github.com"
           git add etat.json produits.json vus.json
           git diff --cached --quiet || (git commit -m "maj stock" && git pull --rebase -q && git push)
+      # GitHub ne lance le cron que 2-3 fois par jour : chaque passage relance donc le suivant (~5 min en tout)
+      - name: Relancer le prochain passage
+        if: always() && github.ref == 'refs/heads/main'
+        run: sleep 60 && gh workflow run stock.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
