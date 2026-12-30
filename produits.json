@@ -204,6 +204,18 @@
     "prixMax": 6.5
   },
   {
+    "nom": "Présentoir de boosters Pokémon Origine Perdue, 36 paquets",
+    "type": "Booster",
+    "url": "https://www.e.leclerc/fp/presentoir-de-boosters-pokemon-origine-perdue-36-paquets-0820650564543",
+    "prixMax": 6.5
+  },
+  {
+    "nom": "Coffret de boosters Pokémon Héros Transcendants, 6 boosters",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.e.leclerc/fp/coffret-de-boosters-pokemon-heros-transcendants-6-boosters-0196214131637",
+    "prixMax": 37
+  },
+  {
     "nom": "Jeu de cartes à collectionner Bundle Écarlate et Violet - Évolutions Prismatiques 6 Boosters",
     "type": "Bundle 6 boosters",
     "url": "https://www.auchan.fr/pokemon-jeu-de-cartes-a-collectionner-bundle-ecarlate-et-violet-evolutions-prismatiques-6-boosters/pr-f1c6dcfd-5982-4b5d-a962-eab65314c47d",
@@ -249,6 +261,12 @@
     "nom": "Pokémon ME06 : booster bundle (6 boosters)",
     "type": "Bundle 6 boosters",
     "url": "https://www.e.leclerc/fp/pokemon-me06-booster-bundle-6-boosters-0196214144002",
+    "prixMax": 37
+  },
+  {
+    "nom": "Présentoir de cartes Pokémon Règne Delta, 36 boosters",
+    "type": "Bundle 6 boosters",
+    "url": "https://www.e.leclerc/fp/presentoir-de-cartes-pokemon-regne-delta-36-boosters-0196214144620",
     "prixMax": 37
   },
   {
